@@ -6,8 +6,22 @@ public class Main {
         Critter c=new Critter("Cow");
         c.poke();
 
+        //Should be the same.
         Vector2D v=new Vector2D(1,2);
         System.out.println(v.show());
+        System.out.println(v.scale(2).show());
+        System.out.println(v.show());
+
+
+        IntBox hirogen=new IntBox(11000);
+        System.out.println(hirogen.show());
+        System.out.println(hirogen.add(-11000).show());
+        System.out.println(hirogen.show());
+
+
+        Triangle.makeTriangle(2);
+
+
     }
 
     //Final prevents the change in value at all.
